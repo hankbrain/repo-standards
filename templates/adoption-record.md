@@ -41,6 +41,8 @@ Why the repo is adopting the base now, and what it followed before.
   entry-point map | no (not applicable without a UI and a CLI over a shared
   service layer)
 - Document drafting lifecycle: yes | not applicable
+- Delivery plan and session hand-off: yes, with the plan file path, hand-off
+  file path, milestone naming and any model-selection step | no
 
 **Labels in use:**
 
