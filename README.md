@@ -17,7 +17,7 @@ copies drift.
 - How code comments and docstrings are written.
 - A few opt-in modules for adjacent practices: issue templates, local
   development secrets, dependency locking, branching and release,
-  agent-operable CLI, document drafting.
+  agent-operable CLI, document drafting, delivery plan and session hand-off.
 
 ## Contents
 
