@@ -42,7 +42,9 @@ Why the repo is adopting the base now, and what it followed before.
   service layer)
 - Document drafting lifecycle: yes | not applicable
 - Delivery plan and session hand-off: yes, with the plan file path, hand-off
-  file path, milestone naming and any model-selection step | no
+  location (a file path, or the designated tracking issue), milestone naming,
+  any model-selection step, any adopter-specific close-out steps and the exact
+  opening prompt if it differs from the default | no
 
 **Labels in use:**
 

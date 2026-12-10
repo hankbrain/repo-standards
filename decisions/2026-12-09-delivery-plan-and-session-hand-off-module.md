@@ -2,6 +2,7 @@
 
 **Date:** 2026-12-09
 **Status:** Accepted
+**Superseded in part by:** 2026-12-09-align-delivery-plan-with-adopter-practice.md
 
 ## Context
 
